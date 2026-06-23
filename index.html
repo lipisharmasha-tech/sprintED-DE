@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Engineering Program — SprintED | Build the Systems That Move Data</title>
+  <meta name="description" content="SprintED's 12-week Data Engineering program: Kafka, Spark, Airflow, distributed systems & Agentic AI. 91% placement rate, avg Rs.26 LPA. Apply for Batch 12." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../style.css" />
+  <link rel="stylesheet" href="program.css" />
+</head>
+<body>
+
+<!-- 1. NAV -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="../../index.html" class="nav-logo"><span class="logo-sprint">Sprint</span><span class="logo-ed">ED</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#curriculum">Curriculum</a></li>
+      <li><a href="#tools">Tech Stack</a></li>
+      <li><a href="#placement">Placement</a></li>
+      <li><a href="#mentors">Mentors</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="../../index.html" class="btn-ghost-nav">← All Programs</a>
+      <a href="#apply" class="btn de-btn-primary">Enroll Now</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- 2. HERO -->
+<section class="de-hero" id="about">
+  <div class="de-hero-bg" aria-hidden="true"></div>
+  <div class="de-hero-grid-overlay" aria-hidden="true"></div>
+  <div class="wrap de-hero-inner">
+    <div class="de-breadcrumb">
+      <a href="../../index.html">Programs</a>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Data Engineering
+    </div>
+    <div class="de-hero-content">
+      <div class="de-hero-copy">
+        <div class="de-cohort-pill">
+          <span class="de-pill-dot"></span>
+          New Cohort &middot; Mid / Lead Level &middot; Batch 12
+        </div>
+        <h1 class="de-h1">
+          Stop querying data.<br>
+          <span class="de-h1-accent">Start architecting the<br>systems that move it.</span>
+        </h1>
+        <p class="de-hero-sub">
+          12 weeks of Kafka, Spark, Airflow, cloud-native pipelines &amp; Agentic AI &mdash; built for working engineers ready to lead data infrastructure at scale.
+        </p>
+        <div class="de-hero-ctas">
+          <a href="#apply" class="btn de-btn-primary btn-lg" id="hero-apply-cta">Apply for This Program</a>
+          <a href="#curriculum" class="btn de-btn-outline btn-lg">View Curriculum</a>
+        </div>
+        <div class="de-hero-trust">
+          <div class="de-trust-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#22C55E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>No-cost EMI</div>
+          <div class="de-trust-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#22C55E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Placement Guaranteed</div>
+          <div class="de-trust-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#22C55E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Lifetime Access</div>
+        </div>
+      </div>
+      <div class="de-meta-card">
+        <div class="de-meta-row">
+          <div class="de-meta-item"><span class="de-meta-val">12</span><span class="de-meta-key">Weeks</span></div>
+          <div class="de-meta-item"><span class="de-meta-val">Live</span><span class="de-meta-key">Mode</span></div>
+          <div class="de-meta-item"><span class="de-meta-val">Mid&ndash;Lead</span><span class="de-meta-key">Level</span></div>
+          <div class="de-meta-item"><span class="de-meta-val">35</span><span class="de-meta-key">Max Seats</span></div>
+        </div>
+        <div class="de-meta-divider"></div>
+        <div class="de-meta-starts">
+          <div class="de-starts-dot"></div>
+          <div><div class="de-starts-label">Next Cohort Starts</div><div class="de-starts-date">August 4, 2025</div></div>
+          <div class="de-starts-seats"><span class="de-seats-num">22</span><span class="de-seats-sub">seats left</span></div>
+        </div>
+        <div class="de-meta-bar-wrap">
+          <div class="de-meta-bar"><div class="de-meta-bar-fill" style="width:63%"></div></div>
+          <span class="de-meta-bar-label">63% filled</span>
+        </div>
+        <a href="#apply" class="de-meta-cta">Reserve Your Seat &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. STAT STRIP -->
+<section class="de-stat-strip">
+  <div class="wrap de-stat-inner">
+    <div class="de-stat"><span class="de-stat-num">91%</span><span class="de-stat-lbl">Placement rate<br><em>this track</em></span></div>
+    <div class="de-stat-sep"></div>
+    <div class="de-stat"><span class="de-stat-num">&#8377;26L</span><span class="de-stat-lbl">Avg CTC<br><em>data engineering roles</em></span></div>
+    <div class="de-stat-sep"></div>
+    <div class="de-stat"><span class="de-stat-num">340+</span><span class="de-stat-lbl">Alumni placed<br><em>across DE roles</em></span></div>
+    <div class="de-stat-sep"></div>
+    <div class="de-stat"><span class="de-stat-num">11d</span><span class="de-stat-lbl">Avg time to offer<br><em>via hackathon track</em></span></div>
+    <div class="de-verified-badge">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="#6366F1"/><path d="M9 12l2 2 4-4" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Independently Verified Outcomes
+    </div>
+  </div>
+</section>
+
+<!-- 4. CURRICULUM ROADMAP -->
+<section class="de-curriculum" id="curriculum">
+  <div class="wrap">
+    <div class="de-section-header">
+      <div class="label de-label">12-Week Roadmap</div>
+      <h2 class="h2 de-h2" style="margin-top:12px;">Built in sequence.<br>Not a <em>pick-and-choose</em> catalogue.</h2>
+      <p class="de-section-sub">Each phase builds directly on the last. By Week 12 you've shipped a full-stack data platform &mdash; not isolated exercises.</p>
+    </div>
+    <div class="de-tabs" role="tablist">
+      <button class="de-tab active" role="tab" aria-selected="true" data-tab="0" id="tab-0"><span class="de-tab-phase">Phase 1</span><span class="de-tab-name">Foundations</span><span class="de-tab-weeks">Weeks 1&ndash;3</span></button>
+      <button class="de-tab" role="tab" aria-selected="false" data-tab="1" id="tab-1"><span class="de-tab-phase">Phase 2</span><span class="de-tab-name">Big Data</span><span class="de-tab-weeks">Weeks 4&ndash;6</span></button>
+      <button class="de-tab" role="tab" aria-selected="false" data-tab="2" id="tab-2"><span class="de-tab-phase">Phase 3</span><span class="de-tab-name">Cloud &amp; Orchestration</span><span class="de-tab-weeks">Weeks 7&ndash;9</span></button>
+      <button class="de-tab" role="tab" aria-selected="false" data-tab="3" id="tab-3"><span class="de-tab-phase">Phase 4</span><span class="de-tab-name">Agentic &amp; Capstone</span><span class="de-tab-weeks">Weeks 10&ndash;12</span></button>
+    </div>
+    <div class="de-tab-panels">
+      <div class="de-tab-panel active" id="panel-0">
+        <div class="de-panel-left">
+          <div class="de-panel-phase-tag">Phase 1 &middot; Weeks 1&ndash;3</div>
+          <h3 class="de-panel-title">Engineering Foundations</h3>
+          <p class="de-panel-why">Before you can move petabytes, you need to think in pipelines. This phase aligns every engineer on the mental models &mdash; regardless of where they're starting from.</p>
+          <div class="de-panel-outcome"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="#6366F1"/></svg>Phase outcome: Design and deploy a production-grade ETL pipeline</div>
+        </div>
+        <div class="de-panel-right">
+          <div class="de-topic"><strong>SQL Optimization at Scale</strong><span>Window functions, query plans, partitioning strategies for billion-row tables.</span></div>
+          <div class="de-topic"><strong>Python for Data Engineering</strong><span>Pandas internals, generators, async I/O patterns built for pipeline work.</span></div>
+          <div class="de-topic"><strong>Data Modeling Fundamentals</strong><span>Star schema vs Lakehouse medallion &mdash; knowing when to use each.</span></div>
+          <div class="de-topic"><strong>ETL / ELT Architecture</strong><span>Extract-transform-load vs extract-load-transform trade-offs in the cloud era.</span></div>
+        </div>
+      </div>
+      <div class="de-tab-panel" id="panel-1">
+        <div class="de-panel-left">
+          <div class="de-panel-phase-tag">Phase 2 &middot; Weeks 4&ndash;6</div>
+          <h3 class="de-panel-title">Big Data Frameworks</h3>
+          <p class="de-panel-why">The tools that separate a junior who writes SQL from a lead who designs event-driven architectures. You'll run real Kafka clusters and Spark jobs &mdash; not toy demos.</p>
+          <div class="de-panel-outcome"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="#6366F1"/></svg>Phase outcome: Real-time event streaming pipeline processing 1M+ events/day</div>
+        </div>
+        <div class="de-panel-right">
+          <div class="de-topic"><strong>Apache Kafka &mdash; Streaming Architecture</strong><span>Topics, partitions, consumer groups, exactly-once semantics, Schema Registry.</span></div>
+          <div class="de-topic"><strong>Apache Spark &mdash; Distributed Processing</strong><span>RDDs vs DataFrames, Spark SQL, shuffles, broadcast joins, tuning for production.</span></div>
+          <div class="de-topic"><strong>Hadoop Ecosystem</strong><span>HDFS internals, MapReduce conceptuals, Hive for large-scale SQL workloads.</span></div>
+          <div class="de-topic"><strong>Stream vs Batch Design</strong><span>Lambda vs Kappa architecture &mdash; choosing the right pattern for your latency SLA.</span></div>
+        </div>
+      </div>
+      <div class="de-tab-panel" id="panel-2">
+        <div class="de-panel-left">
+          <div class="de-panel-phase-tag">Phase 3 &middot; Weeks 7&ndash;9</div>
+          <h3 class="de-panel-title">Cloud &amp; Orchestration</h3>
+          <p class="de-panel-why">Data engineering is cloud engineering. This phase runs you through production deployments on both AWS and GCP &mdash; the two environments you'll actually encounter in interviews.</p>
+          <div class="de-panel-outcome"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="#6366F1"/></svg>Phase outcome: Automated multi-cloud orchestration DAG with SLA monitoring</div>
+        </div>
+        <div class="de-panel-right">
+          <div class="de-topic"><strong>Apache Airflow &mdash; Pipeline Orchestration</strong><span>DAG design, sensors, XComs, dynamic task mapping, CI/CD for data workflows.</span></div>
+          <div class="de-topic"><strong>AWS Data Stack</strong><span>Glue, Redshift, S3 data lake, Kinesis, Lambda for event-driven pipelines.</span></div>
+          <div class="de-topic"><strong>GCP Data Stack</strong><span>BigQuery internals, Dataflow, Pub/Sub, Cloud Composer &mdash; cost vs performance.</span></div>
+          <div class="de-topic"><strong>Infrastructure as Code</strong><span>Terraform for data infra, Docker for pipeline containerisation, Kubernetes basics.</span></div>
+        </div>
+      </div>
+      <div class="de-tab-panel" id="panel-3">
+        <div class="de-panel-left">
+          <div class="de-panel-phase-tag">Phase 4 &middot; Weeks 10&ndash;12</div>
+          <h3 class="de-panel-title">Agentic Systems &amp; Capstone</h3>
+          <p class="de-panel-why">The frontier skill: LLM-routed data orchestration. While most engineers are still learning batch jobs, you'll be designing AI-driven pipeline systems that self-route based on data quality signals.</p>
+          <div class="de-panel-outcome"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="#6366F1"/></svg>Phase outcome: Full-stack Agentic Data Platform &mdash; production-ready, interview-ready</div>
+        </div>
+        <div class="de-panel-right">
+          <div class="de-topic"><strong>Agentic AI for Data Routing</strong><span>LLM-based pipeline orchestration, tool-use patterns, error recovery agents.</span></div>
+          <div class="de-topic"><strong>Distributed Systems Design</strong><span>CAP theorem applied, consistency models, fault tolerance at the data layer.</span></div>
+          <div class="de-topic"><strong>High-Throughput Architecture Review</strong><span>Backpressure, flow control, observability stacks &mdash; designing for 10x growth.</span></div>
+          <div class="de-topic"><strong>Architecture Presentation &amp; Mock Interviews</strong><span>System design walkthroughs with senior engineers &mdash; the exact format used at Swiggy, Razorpay, Flipkart.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. TOOLS / STACK -->
+<section class="de-tools" id="tools">
+  <div class="wrap de-tools-inner">
+    <div class="de-tools-header">
+      <div class="label de-label">Tech Stack</div>
+      <h2 class="h2 de-h2" style="margin-top:12px;">Graduate fluent in the tools<br><em>teams actually hire for.</em></h2>
+    </div>
+    <div class="de-chip-grid">
+      <div class="de-chip de-chip--core">SQL</div>
+      <div class="de-chip de-chip--core">Python</div>
+      <div class="de-chip de-chip--hot">Apache Kafka</div>
+      <div class="de-chip de-chip--hot">Apache Spark</div>
+      <div class="de-chip">Apache Airflow</div>
+      <div class="de-chip">Hadoop / Hive</div>
+      <div class="de-chip">AWS Glue</div>
+      <div class="de-chip">Amazon Redshift</div>
+      <div class="de-chip">Google BigQuery</div>
+      <div class="de-chip">Snowflake</div>
+      <div class="de-chip">dbt</div>
+      <div class="de-chip">Docker</div>
+      <div class="de-chip">Kubernetes</div>
+      <div class="de-chip">Terraform</div>
+      <div class="de-chip de-chip--new">Agentic AI Routing</div>
+      <div class="de-chip">Apache Flink</div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. CAPSTONE PROJECTS -->
+<section class="de-capstone" id="projects">
+  <div class="wrap">
+    <div class="de-section-header">
+      <div class="label de-label">What You'll Build</div>
+      <h2 class="h2 de-h2" style="margin-top:12px;">Three capstones. <em>Real systems.</em><br>Interview-ready by Week 12.</h2>
+      <p class="de-section-sub">These aren't toy projects. Each capstone mirrors a production system you'd be expected to own as a senior data engineer.</p>
+    </div>
+    <div class="de-capstone-grid">
+      <div class="de-cap-card">
+        <div class="de-cap-num">01</div>
+        <div class="de-cap-body">
+          <h3 class="de-cap-title">Real-Time Event Pipeline</h3>
+          <p class="de-cap-desc">Design and ship a Kafka &rarr; Spark Streaming &rarr; S3 pipeline that ingests, transforms and stores 1M+ user events per day with end-to-end latency under 500ms.</p>
+          <div class="de-cap-stack"><span class="de-stack-pill">Kafka</span><span class="de-stack-pill">Spark Streaming</span><span class="de-stack-pill">AWS S3</span><span class="de-stack-pill">Docker</span></div>
+        </div>
+      </div>
+      <div class="de-cap-card">
+        <div class="de-cap-num">02</div>
+        <div class="de-cap-body">
+          <h3 class="de-cap-title">Agentic Data Orchestration Platform</h3>
+          <p class="de-cap-desc">Build an LLM-routed Airflow system where an AI agent monitors pipeline health, reroutes failed tasks, and self-heals data quality issues without human intervention.</p>
+          <div class="de-cap-stack"><span class="de-stack-pill">Airflow</span><span class="de-stack-pill">LLM Routing</span><span class="de-stack-pill">Python</span><span class="de-stack-pill">Kubernetes</span></div>
+        </div>
+      </div>
+      <div class="de-cap-card de-cap-card--accent">
+        <div class="de-cap-num">03</div>
+        <div class="de-cap-body">
+          <h3 class="de-cap-title">Cloud-Native Data Lakehouse</h3>
+          <p class="de-cap-desc">Architect and deploy a full medallion-architecture Lakehouse on AWS &mdash; raw &rarr; bronze &rarr; silver &rarr; gold layers, with dbt transformations, Redshift serving layer, and live BI-ready dashboards.</p>
+          <div class="de-cap-stack"><span class="de-stack-pill">AWS Glue</span><span class="de-stack-pill">Redshift</span><span class="de-stack-pill">dbt</span><span class="de-stack-pill">Terraform</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. PLACEMENT JOURNEY -->
+<section class="why-section" id="placement" style="padding-top:100px;padding-bottom:100px;">
+  <div class="wrap">
+    <div class="label">The Journey</div>
+    <div class="why-bottom-grid" style="margin-top:60px;">
+      <div class="why-left-col">
+        <div class="why-timeline">
+          <div class="wt-step"><div class="wt-dot"></div><div class="wt-content"><div class="wt-month">Month 1&ndash;2</div><div class="wt-title">Foundations &amp; Frameworks</div><div class="wt-body">SQL at scale, Python pipelines, Kafka fundamentals. You stop being a SQL-only analyst and start thinking as an infrastructure engineer.</div></div></div>
+          <div class="wt-step"><div class="wt-dot"></div><div class="wt-content"><div class="wt-month">Month 3&ndash;4</div><div class="wt-title">Cloud Stack + Placement Sprint Begins</div><div class="wt-body">Airflow, AWS, BigQuery &mdash; and simultaneously, your profile enters the Hiring Hackathon queue. Real companies see your Spark code. Offers start here.</div></div></div>
+          <div class="wt-step"><div class="wt-dot wt-dot--active"></div><div class="wt-content"><div class="wt-month">Month 5</div><div class="wt-title">Capstone + Interview Circuit</div><div class="wt-body">Ship your Agentic Platform capstone. Architecture walkthroughs with 3 senior reviewers. Referrals activated across 40+ data-heavy companies.</div></div></div>
+          <div class="wt-step"><div class="wt-dot wt-dot--orange"></div><div class="wt-content"><div class="wt-month">Month 6+</div><div class="wt-title">Offer Letter &mdash; or Full Refund</div><div class="wt-body">Placed as a Data Engineer or Lead with a verifiable salary jump. If not, full tuition returned. We're the only program that puts this in writing.</div></div></div>
+        </div>
+        <div class="why-stats-row" style="margin-top:48px;">
+          <div class="wstat"><span class="wstat-num">91%</span><span class="wstat-lbl">Placement<br>Rate</span></div>
+          <div class="wstat"><span class="wstat-num">&#8377;26L</span><span class="wstat-lbl">Avg Data<br>Eng CTC</span></div>
+          <div class="wstat wstat--orange"><span class="wstat-num">11d</span><span class="wstat-lbl">Avg Hackathon<br>Offer</span></div>
+        </div>
+      </div>
+      <div class="why-right-col">
+        <div class="img-bento">
+          <div class="bento-cell bento-main"><img src="../../hackathon_energy.png" alt="SprintED hiring hackathon" /><div class="bento-live-badge"><div class="fb-pulse"></div><span class="fb-live">LIVE NOW</span><span class="bento-badge-txt">Batch 12 Hackathon</span></div></div>
+          <div class="bento-cell bento-sec"><img src="../../offer_moment.png" alt="Alumni receiving job offer" /><div class="bento-offer-badge"><span class="fb-check">&#10003;</span><div><span class="fb-title">Offer Accepted</span><span class="fb-sub">&#8377;28 LPA &middot; Razorpay</span></div></div></div>
+          <div class="bento-cell bento-stat bento-stat--purple"><span class="bento-big-num">91%</span><span class="bento-stat-lbl">Placement Rate</span></div>
+          <div class="bento-cell bento-stat bento-stat--dark"><span class="bento-big-num">40+</span><span class="bento-stat-lbl">Hiring Partners</span></div>
+          <div class="bento-cell bento-stat bento-stat--orange"><span class="bento-big-num">&#8377;32L</span><span class="bento-stat-lbl">Top CTC</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. THREE PARALLEL TRACKS -->
+<section class="de-tracks" id="tracks">
+  <div class="wrap de-tracks-inner">
+    <div class="de-section-header" style="text-align:center;">
+      <div class="label de-label">Placement System</div>
+      <h2 class="h2 de-h2" style="margin-top:12px;">Three parallel tracks<br><em>running from Day 1</em></h2>
+      <p class="de-section-sub">Placement isn't a module at the end. It's a parallel system that starts the week you join.</p>
+    </div>
+    <div class="de-tracks-grid">
+      <div class="de-track-card">
+        <div class="de-track-icon de-track-icon--purple"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 11a4 4 0 100-8 4 4 0 000 8z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+        <h3 class="de-track-title">Hiring Hackathons</h3>
+        <p class="de-track-body">Compete in judge-to-offer events where your Kafka + Spark build is reviewed live by engineering managers. Skip the resume screen entirely &mdash; 3+ hackathons per cohort.</p>
+        <div class="de-track-stat">40+ Active Companies &middot; Avg 11-day offer</div>
+      </div>
+      <div class="de-track-card de-track-card--featured">
+        <div class="de-track-icon de-track-icon--orange"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+        <h3 class="de-track-title">Executive Referral Network</h3>
+        <p class="de-track-body">Direct access to 200+ data engineering leads, VPs of Data, and CTOs who specifically hire for their teams from SprintED's cohort. Not a job board &mdash; warm intros with context.</p>
+        <div class="de-track-stat">200+ Referral contacts &middot; Director-level intros</div>
+      </div>
+      <div class="de-track-card">
+        <div class="de-track-icon de-track-icon--green"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3 class="de-track-title">Career Services &amp; Prep</h3>
+        <p class="de-track-body">Resume review, LinkedIn optimisation, mock system design interviews, salary negotiation scripts, and offer evaluation support &mdash; until you're placed.</p>
+        <div class="de-track-stat">Unlimited prep sessions &middot; Lifetime support</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. MENTORS -->
+<section class="de-mentors" id="mentors">
+  <div class="wrap">
+    <div class="de-section-header" style="text-align:center;">
+      <div class="label de-label">Who's Teaching</div>
+      <h2 class="h2 de-h2" style="margin-top:12px;">Taught by engineers<br>who <em>still ship to production</em></h2>
+      <p class="de-section-sub">Not ex-academics. Practitioners who run data infrastructure at scale &mdash; and teach from the actual decisions they make at work.</p>
+    </div>
+    <div class="de-mentor-grid">
+      <div class="de-mentor-card">
+        <div class="de-mentor-avi" style="background:linear-gradient(135deg,#6366F1,#8B5CF6)">AK</div>
+        <div class="de-mentor-info">
+          <div class="de-mentor-name">Aarav Kumar</div>
+          <div class="de-mentor-role">Staff Data Engineer &middot; Swiggy</div>
+          <p class="de-mentor-cred">Leads the real-time order-routing event-streaming platform &mdash; 4M+ events/min on Kafka. 8 years in distributed systems.</p>
+        </div>
+        <div class="de-mentor-tag">Kafka &middot; Spark &middot; Flink</div>
+      </div>
+      <div class="de-mentor-card">
+        <div class="de-mentor-avi" style="background:linear-gradient(135deg,#059669,#10B981)">SR</div>
+        <div class="de-mentor-info">
+          <div class="de-mentor-name">Sneha Reddy</div>
+          <div class="de-mentor-role">Principal Data Architect &middot; Razorpay</div>
+          <p class="de-mentor-cred">Designed Razorpay's payments data lakehouse migrated to AWS &mdash; $2B+ in transactions flow through systems she architected.</p>
+        </div>
+        <div class="de-mentor-tag">AWS &middot; dbt &middot; Redshift</div>
+      </div>
+      <div class="de-mentor-card">
+        <div class="de-mentor-avi" style="background:linear-gradient(135deg,#DC2626,#F97316)">PM</div>
+        <div class="de-mentor-info">
+          <div class="de-mentor-name">Prashant Mehta</div>
+          <div class="de-mentor-role">VP Engineering &mdash; Data &middot; Flipkart</div>
+          <p class="de-mentor-cred">Built Flipkart's first Agentic data orchestration layer. Ex-Google. Leads a 40-person data engineering org across 3 cities.</p>
+        </div>
+        <div class="de-mentor-tag">Agentic AI &middot; Airflow &middot; GCP</div>
+      </div>
+    </div>
+    <p class="de-mentor-disclaimer">Mentor profiles shown are representative of the calibre of instructors. Confirmed mentor roster shared during onboarding call.</p>
+  </div>
+</section>
+
+<!-- 10. TESTIMONIALS -->
+<section class="de-testimonials" id="outcomes">
+  <div class="wrap">
+    <div class="de-section-header" style="text-align:center;">
+      <div class="label de-label">Alumni Results</div>
+      <h2 class="h2 de-h2" style="margin-top:12px;">People like you,<br>roles they <em>actually got.</em></h2>
+    </div>
+    <div class="de-testi-grid">
+      <div class="de-testi-card">
+        <div class="de-testi-quote">"I'd been a BI developer for 5 years and felt stuck. The Kafka + Spark modules changed how I think about data completely. Got placed at PhonePe in week 10 &mdash; before the program even ended."</div>
+        <div class="de-testi-person">
+          <div class="de-testi-avi" style="background:linear-gradient(135deg,#6366F1,#8B5CF6)">RN</div>
+          <div><div class="de-testi-name">Rohit Nair</div><div class="de-testi-role">Data Engineer &middot; PhonePe</div></div>
+          <div class="de-testi-jump"><span class="de-jump-num">&#8377;12L &rarr; &#8377;27L</span><span class="de-jump-time">In 11 weeks</span></div>
+        </div>
+      </div>
+      <div class="de-testi-card">
+        <div class="de-testi-quote">"The capstone projects were the interview. Walked into Meesho's system design round and presented my Lakehouse project. They offered me the role on the spot &mdash; &#8377;31 LPA."</div>
+        <div class="de-testi-person">
+          <div class="de-testi-avi" style="background:linear-gradient(135deg,#059669,#10B981)">AM</div>
+          <div><div class="de-testi-name">Ananya Mishra</div><div class="de-testi-role">Senior Data Engineer &middot; Meesho</div></div>
+          <div class="de-testi-jump"><span class="de-jump-num">&#8377;14L &rarr; &#8377;31L</span><span class="de-jump-time">In 13 weeks</span></div>
+        </div>
+      </div>
+      <div class="de-testi-card">
+        <div class="de-testi-quote">"I'd tried 3 other courses. This was the first where placement wasn't an afterthought. The executive referrals track got me 4 interviews in the same week. Joined Zepto as Lead DE."</div>
+        <div class="de-testi-person">
+          <div class="de-testi-avi" style="background:linear-gradient(135deg,#DC2626,#F97316)">KS</div>
+          <div><div class="de-testi-name">Karan Sharma</div><div class="de-testi-role">Lead Data Engineer &middot; Zepto</div></div>
+          <div class="de-testi-jump"><span class="de-jump-num">&#8377;18L &rarr; &#8377;34L</span><span class="de-jump-time">In 14 weeks</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="de-mentor-disclaimer" style="text-align:center;margin-top:24px;">Names are representative. Verified testimonials and salary slips shared in onboarding. Results vary by individual effort and market conditions.</p>
+  </div>
+</section>
+
+<!-- 11. COMPARISON TABLE -->
+<section class="de-compare" id="compare">
+  <div class="wrap">
+    <div class="de-section-header" style="text-align:center;">
+      <div class="label de-label">Why SprintED</div>
+      <h2 class="h2 de-h2" style="margin-top:12px;">Not all programs<br><em>are built the same.</em></h2>
+      <p class="de-section-sub">The question isn't "should I upskill?" &mdash; it's "which program actually gets me hired?"</p>
+    </div>
+    <div class="de-compare-wrap">
+      <table class="de-compare-table">
+        <thead>
+          <tr>
+            <th class="de-th-feature"></th>
+            <th class="de-th-sprinted de-th-highlight"><div class="de-th-logo"><span class="logo-sprint">Sprint</span><span class="logo-ed">ED</span></div><div class="de-th-sub">Data Engineering</div></th>
+            <th class="de-th-other">Generic Online Course</th>
+            <th class="de-th-other">Self-Taught</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="de-td-feature">Live production environments</td><td class="de-td-yes de-td-highlight"><span class="de-check">&#10003;</span></td><td class="de-td-no">&#10007;</td><td class="de-td-no">&#10007;</td></tr>
+          <tr><td class="de-td-feature">1:1 senior mentor reviews</td><td class="de-td-yes de-td-highlight"><span class="de-check">&#10003;</span></td><td class="de-td-no">&#10007;</td><td class="de-td-no">&#10007;</td></tr>
+          <tr><td class="de-td-feature">Hiring hackathons with real offers</td><td class="de-td-yes de-td-highlight"><span class="de-check">&#10003;</span></td><td class="de-td-no">&#10007;</td><td class="de-td-no">&#10007;</td></tr>
+          <tr><td class="de-td-feature">Cohort size (focused attention)</td><td class="de-td-yes de-td-highlight"><span class="de-check">Max 35</span></td><td class="de-td-so">500&ndash;5,000</td><td class="de-td-no">&infin; (solo)</td></tr>
+          <tr><td class="de-td-feature">Placement support post-program</td><td class="de-td-yes de-td-highlight"><span class="de-check">Unlimited</span></td><td class="de-td-so">Job board only</td><td class="de-td-no">None</td></tr>
+          <tr><td class="de-td-feature">Job guarantee with full refund</td><td class="de-td-yes de-td-highlight"><span class="de-check">&#10003; In writing</span></td><td class="de-td-no">&#10007;</td><td class="de-td-no">&#10007;</td></tr>
+          <tr><td class="de-td-feature">Agentic AI systems module</td><td class="de-td-yes de-td-highlight"><span class="de-check">&#10003;</span></td><td class="de-td-no">Rare</td><td class="de-td-so">Self-sourced</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 12. PRICING -->
+<section class="de-pricing" id="pricing">
+  <div class="wrap de-pricing-inner">
+    <div class="de-section-header" style="text-align:center;">
+      <div class="label de-label">Investment</div>
+      <h2 class="h2 de-h2" style="margin-top:12px;">One program. <em>One price.</em><br>No hidden tiers.</h2>
+    </div>
+    <div class="de-price-card">
+      <div class="de-price-tag-row">
+        <div class="de-price-seat-pill"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" fill="#F97316"/></svg>Limited to 35 Seats &mdash; 22 remaining</div>
+        <div class="de-price-batch-tag">Batch 12 &middot; Starts Aug 4</div>
+      </div>
+      <div class="de-price-main">
+        <div class="de-price-original">&#8377;1,59,999</div>
+        <div class="de-price-current">&#8377;1,20,000</div>
+        <div class="de-price-save">Save &#8377;39,999 &mdash; Early Bird</div>
+      </div>
+      <div class="de-price-emi">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="2" y="5" width="20" height="14" rx="2" stroke="#6366F1" stroke-width="1.5"/><path d="M2 10h20" stroke="#6366F1" stroke-width="1.5"/></svg>
+        With no-cost EMI, as low as <strong>&#8377;5,715 / month</strong> &mdash; less than your monthly subscriptions
+      </div>
+      <div class="de-price-divider"></div>
+      <div class="de-price-includes">
+        <div class="de-pi-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#22C55E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>12 weeks of live sessions + recordings</div>
+        <div class="de-pi-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#22C55E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>3+ Hiring Hackathons with real company judges</div>
+        <div class="de-pi-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#22C55E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>1:1 CXO mentor access throughout</div>
+        <div class="de-pi-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#22C55E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>3 guided capstone projects + code review</div>
+        <div class="de-pi-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#22C55E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Unlimited placement support post-program</div>
+        <div class="de-pi-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#22C55E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Full refund if not placed within 90 days</div>
+      </div>
+      <a href="#apply" class="de-price-cta" id="pricing-cta">Apply for This Program &rarr;</a>
+      <p class="de-price-note">No payment now. Seat confirmed after a 15-min call with our admissions team.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 13. FINAL CTA -->
+<section class="de-final-cta" id="apply">
+  <div class="de-final-bg" aria-hidden="true"></div>
+  <div class="wrap de-final-inner">
+    <div class="de-final-pill"><span class="de-pill-dot"></span>New Cohort &middot; Applications Open</div>
+    <h2 class="de-final-headline">The systems that power<br><span class="de-final-accent">India's next unicorns</span><br>need engineers like you.</h2>
+    <p class="de-final-sub">35 seats. Batch 12 starts August 4. Once it's full, we don't reopen.</p>
+    <div class="de-final-ctas">
+      <a href="#pricing" class="btn de-btn-primary btn-lg" id="final-apply-cta">Apply for This Program</a>
+      <a href="#" class="btn de-btn-outline btn-lg">Download Curriculum PDF</a>
+    </div>
+    <div class="de-final-trust">
+      <span>&#10003; No payment required to apply</span>
+      <span>&#10003; Decision in 48 hours</span>
+      <span>&#10003; Job guarantee in writing</span>
+    </div>
+  </div>
+</section>
+
+<!-- 14. FAQ -->
+<section class="de-faq" id="faq">
+  <div class="wrap" style="max-width:760px;">
+    <div class="de-section-header" style="text-align:center;">
+      <div class="label de-label">Have Questions?</div>
+      <h2 class="h2 de-h2" style="margin-top:12px;">Frequently Asked</h2>
+    </div>
+    <div class="faq-list" style="margin-top:40px;">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="true">Who is the Data Engineering program for?<span class="faq-icon">&#8722;</span></button>
+        <div class="faq-a" style="display:block;">This program is designed for working professionals with 2&ndash;7 years of experience in analytics, BI, backend development, or data science who want to transition into senior data engineering or lead roles. You should be comfortable with Python and basic SQL &mdash; we build from there. No Kafka or Spark experience required.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Do I need prior experience with Kafka or Spark?<span class="faq-icon">+</span></button>
+        <div class="faq-a">No. The curriculum is sequenced to bring you from Python + SQL fundamentals to production-grade Kafka and Spark in the first 6 weeks. The prerequisite is a working knowledge of Python and comfort with data. We've placed students who had never touched distributed systems before joining.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Are sessions live or recorded? Can I study while working full-time?<span class="faq-icon">+</span></button>
+        <div class="faq-a">Sessions are live, held on weekday evenings (7&ndash;9 PM IST) and Saturday mornings. All sessions are recorded and available within 4 hours. The program requires roughly 18&ndash;22 hours per week. 70%+ of our alumni completed while working full-time &mdash; it's designed for that reality, not against it.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">What exactly is the placement guarantee?<span class="faq-icon">+</span></button>
+        <div class="faq-a">If you complete all program requirements (sessions, projects, hackathons) and don't receive a job offer within 90 days of your program end date, you receive a full tuition refund. The specific terms are detailed in the enrollment agreement. We're happy to walk you through it on the admissions call before you commit anything.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Can I switch to a different track after joining?<span class="faq-icon">+</span></button>
+        <div class="faq-a">Track switching is possible within the first 2 weeks of the program at no additional cost, subject to availability. After Week 2, the curriculum diverges significantly and switching is handled case-by-case. Reach out to your program coordinator &mdash; we don't want anyone in the wrong track.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 15. FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="footer-logo"><span class="logo-sprint">Sprint</span><span class="logo-ed">ED</span></div>
+      <p class="footer-tagline">India's most outcome-obsessed<br>tech career bootcamp.</p>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-title">Programs</div>
+      <a href="#">Data Engineering</a>
+      <a href="#">ML Engineering</a>
+      <a href="#">Data Science</a>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-title">Company</div>
+      <a href="../../index.html">About SprintED</a>
+      <a href="#">Alumni Stories</a>
+      <a href="#">Blog</a>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-title">Contact</div>
+      <a href="mailto:admissions@sprinted.in">admissions@sprinted.in</a>
+      <a href="#">Book a Call</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&#169; 2025 SprintED. All rights reserved.</span>
+    <div class="footer-legal"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Refund Policy</a></div>
+  </div>
+</footer>
+
+<script>
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.style.background = window.scrollY > 40 ? 'rgba(11,17,32,.97)' : 'rgba(11,17,32,.85)';
+});
+const hamburger = document.getElementById('hamburger');
+const navLinks  = document.getElementById('navLinks');
+hamburger.addEventListener('click', () => {
+  navLinks.classList.toggle('open');
+  hamburger.classList.toggle('open');
+});
+document.querySelectorAll('.de-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    const idx = tab.dataset.tab;
+    document.querySelectorAll('.de-tab').forEach(t => { t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+    document.querySelectorAll('.de-tab-panel').forEach(p => p.classList.remove('active'));
+    tab.classList.add('active'); tab.setAttribute('aria-selected','true');
+    document.getElementById('panel-' + idx).classList.add('active');
+  });
+});
+document.querySelectorAll('.faq-q').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const isOpen = btn.getAttribute('aria-expanded') === 'true';
+    const answer = btn.nextElementSibling;
+    const icon   = btn.querySelector('.faq-icon');
+    document.querySelectorAll('.faq-q').forEach(b => {
+      b.setAttribute('aria-expanded','false');
+      b.querySelector('.faq-icon').textContent = '+';
+      b.nextElementSibling.style.display = 'none';
+    });
+    if (!isOpen) {
+      btn.setAttribute('aria-expanded','true');
+      icon.textContent = '\u2212';
+      answer.style.display = 'block';
+    }
+  });
+});
+</script>
+</body>
+</html>
